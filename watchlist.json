@@ -1456,6 +1456,12 @@
         "mentions_duo": false,
         "released": "2026-10-30T23:13:03Z",
         "version": "13.3.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:51:02Z",
+        "version": "13.4.0"
       }
     ],
     "name": "MyRallyCoach",
@@ -2722,6 +2728,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T20:19:17Z",
         "version": "9.1.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:46:31Z",
+        "version": "9.1.2"
       }
     ],
     "name": "HRV4Training",
@@ -5309,6 +5321,12 @@
         "mentions_duo": true,
         "released": "2026-10-20T22:01:56Z",
         "version": "14.1.1"
+      },
+      {
+        "evidence": "the iPhone app.  • And More  Smoother forecast animations, iPhone Duo improvements and lots of fixes.",
+        "mentions_duo": true,
+        "released": "2026-11-28T20:16:05Z",
+        "version": "14.2"
       }
     ],
     "name": "UV Index Widget - Worldwide",
@@ -6527,6 +6545,12 @@
         "mentions_duo": false,
         "released": "2026-11-14T01:43:25Z",
         "version": "2.6.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T03:45:54Z",
+        "version": "2.7.0"
       }
     ],
     "name": "Tripo AI: 3D Model Generator",
@@ -6743,6 +6767,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T16:04:37Z",
         "version": "2.1.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:53:47Z",
+        "version": "2.1.3"
       }
     ],
     "name": "AI Song Maker - Soniva Music",
@@ -9277,6 +9307,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T16:07:29Z",
         "version": "1.7.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:25:25Z",
+        "version": "1.8.0"
       }
     ],
     "name": "On Cue Teleprompter",
@@ -9883,6 +9919,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T19:01:21Z",
         "version": "13.15.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T21:52:44Z",
+        "version": "13.15.3"
       }
     ],
     "name": "Hallow: Prayer & Meditation",
@@ -11495,6 +11537,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T16:07:07Z",
         "version": "1.5.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:05:38Z",
+        "version": "1.5.4"
       }
     ],
     "name": "Songspot: Guess the song!",
@@ -15525,6 +15573,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T22:05:32Z",
         "version": "4.0.44"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T23:46:04Z",
+        "version": "4.0.45"
       }
     ],
     "name": "Quo (formerly OpenPhone)",
@@ -16893,6 +16947,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T00:04:09Z",
         "version": "1.75.35"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:49:51Z",
+        "version": "1.75.36"
       }
     ],
     "name": "Sekai: Create · Remix · Play",
@@ -18591,6 +18651,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T09:53:52Z",
         "version": "27.0.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T11:17:46Z",
+        "version": "27.1.0"
       }
     ],
     "name": "Bazaart AI Photo Editor Design",
@@ -18645,6 +18711,12 @@
         "mentions_duo": false,
         "released": "2026-11-11T08:41:25Z",
         "version": "6.1.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:56:57Z",
+        "version": "6.2.0"
       }
     ],
     "name": "BlazePod",
@@ -18981,6 +19053,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T01:44:05Z",
         "version": "6.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T13:41:37Z",
+        "version": "6.1.1"
       }
     ],
     "name": "Detail: AI Video Editor",
@@ -19119,6 +19197,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T16:54:27Z",
         "version": "8.0.37"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:29:28Z",
+        "version": "8.0.38"
       }
     ],
     "name": "SessionTalk Pro Softphone",
@@ -20155,6 +20239,12 @@
         "mentions_duo": false,
         "released": "2026-11-08T02:28:53Z",
         "version": "5.22.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:00:29Z",
+        "version": "5.22.3"
       }
     ],
     "name": "Smart Receipts: Expenses & Tax",
@@ -21806,6 +21896,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T18:21:34Z",
         "version": "4.3.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:39:53Z",
+        "version": "4.3.8"
       }
     ],
     "name": "2Do: To Do List & Task Manager",
@@ -21848,6 +21944,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T17:59:58Z",
         "version": "4.3.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:24:56Z",
+        "version": "4.3.8"
       }
     ],
     "name": "2Do: To Do List, Tasks & Notes",
@@ -26032,6 +26134,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T14:14:35Z",
         "version": "12.161.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:40:58Z",
+        "version": "12.161.2"
       }
     ],
     "name": "ChargeHub EV Charge Point Map",
@@ -27653,6 +27761,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T19:02:22Z",
         "version": "1.0.13"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T13:24:43Z",
+        "version": "1.0.14"
       }
     ],
     "name": "Projeto Grau 2",
@@ -27707,6 +27821,12 @@
         "mentions_duo": false,
         "released": "2026-10-17T23:04:08Z",
         "version": "3.92"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:29:01Z",
+        "version": "3.93"
       }
     ],
     "name": "Coloring Match",
@@ -28266,6 +28386,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T03:08:19Z",
         "version": "5.0.8"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:09:43Z",
+        "version": "5.0.9"
       }
     ],
     "name": "Soro - For Sonos",
@@ -28696,6 +28822,12 @@
         "mentions_duo": true,
         "released": "2026-10-18T14:37:39Z",
         "version": "5.4.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T15:16:46Z",
+        "version": "5.4.2"
       }
     ],
     "name": "FocusPomo · Pomodoro Timer",
@@ -29248,6 +29380,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T07:02:48Z",
         "version": "4.7.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:43:51Z",
+        "version": "4.8"
       }
     ],
     "name": "PolyFootball",
@@ -29699,6 +29837,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T06:38:58Z",
         "version": "7.11.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T11:51:27Z",
+        "version": "7.12.0"
       }
     ],
     "name": "Motivation - Daily quotes",
@@ -29921,6 +30065,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T18:26:38Z",
         "version": "2.1.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:48:19Z",
+        "version": "2.1.9"
       }
     ],
     "name": "Manhunt: Hide and Seek",
@@ -30690,6 +30840,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T00:46:19Z",
         "version": "7.3.20"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:46:30Z",
+        "version": "7.3.21"
       }
     ],
     "name": "Idle Slayer: Addictive Clicker",
@@ -31200,6 +31356,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T23:51:41Z",
         "version": "2.4.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:23:30Z",
+        "version": "2.4.2"
       }
     ],
     "name": "Profit AI - Trading Assistant",
@@ -32646,6 +32808,12 @@
         "mentions_duo": false,
         "released": "2026-10-31T18:07:25Z",
         "version": "8.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T23:48:01Z",
+        "version": "8.5"
       }
     ],
     "name": "Elite Auto Brasil : Moto Grau",
@@ -34365,6 +34533,12 @@
         "mentions_duo": false,
         "released": "2026-11-22T18:23:43Z",
         "version": "10.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:03:03Z",
+        "version": "10.2"
       }
     ],
     "name": "Roadtrip: Planner & Fuel Log",
@@ -34605,6 +34779,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T21:54:09Z",
         "version": "1.4.18"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:13:04Z",
+        "version": "1.4.19"
       }
     ],
     "name": "Shoot Die Repeat",
@@ -35421,11 +35601,17 @@
         "mentions_duo": false,
         "released": "2026-07-02T03:17:57Z",
         "version": "2.0.1"
+      },
+      {
+        "evidence": "Made for iPhone Duo, and a better fit on every screen.  • iPhone Duo support. R",
+        "mentions_duo": true,
+        "released": "2026-11-28T22:28:09Z",
+        "version": "2.0.3"
       }
     ],
     "name": "AA Big Book App",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "survey",
     "track_id": 1067750892
   },
@@ -35961,6 +36147,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T23:58:25Z",
         "version": "1.1.59"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:56:07Z",
+        "version": "1.1.60"
       }
     ],
     "name": "Colony Flow!",
@@ -36021,6 +36213,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T04:50:33Z",
         "version": "8.2.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:17:07Z",
+        "version": "8.2.4"
       }
     ],
     "name": "Dreamy Room",
@@ -36075,6 +36273,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T05:29:33Z",
         "version": "1.19"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T01:21:50Z",
+        "version": "1.20"
       }
     ],
     "name": "Foodie Pop!",
@@ -37609,6 +37813,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T11:03:48Z",
         "version": "6.19.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T13:00:33Z",
+        "version": "6.19.2"
       }
     ],
     "name": "adidas: Shop Shoes & Clothing",
@@ -37663,6 +37873,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T01:50:14Z",
         "version": "11"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:25:04Z",
+        "version": "11.1"
       }
     ],
     "name": "Marvis Pro",
@@ -38083,6 +38299,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T06:58:08Z",
         "version": "1.26.30"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:18:47Z",
+        "version": "1.26.31"
       }
     ],
     "name": "Hidden Objects Coastal Hill",
@@ -38467,6 +38689,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T13:56:07Z",
         "version": "5.9.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:46:58Z",
+        "version": "5.10.0"
       }
     ],
     "name": "TouchRetouch",
@@ -39988,6 +40216,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T07:42:23Z",
         "version": "2.6.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T01:13:27Z",
+        "version": "2.6.4"
       }
     ],
     "name": "AI Video Generator - Vidmor",
@@ -41681,6 +41915,12 @@
         "mentions_duo": false,
         "released": "2026-11-17T01:56:54Z",
         "version": "2.6.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:51:39Z",
+        "version": "2.7.0"
       }
     ],
     "name": "MyDex TCG Card Scanner",
@@ -42401,6 +42641,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T18:54:01Z",
         "version": "11.24.2026"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:32:00Z",
+        "version": "11.28.2026"
       }
     ],
     "name": "Pose Tool 3D",
@@ -43685,6 +43931,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T23:30:35Z",
         "version": "10.0.400+650"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T18:53:55Z",
+        "version": "10.0.450+2700"
       }
     ],
     "name": "Alpin Quest PRO – Outdoor GPS",
@@ -43861,6 +44113,7 @@
         "version": "1.7.1"
       }
     ],
+    "missing": true,
     "name": "Just Sensors",
     "source": null,
     "status": "unknown",
@@ -45438,6 +45691,12 @@
         "mentions_duo": false,
         "released": "2026-09-05T20:37:33Z",
         "version": "1.1.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:23:47Z",
+        "version": "1.2.0"
       }
     ],
     "name": "Gibberish Writer",
@@ -48132,6 +48391,12 @@
         "mentions_duo": false,
         "released": "2026-08-07T13:59:47Z",
         "version": "1.183.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:39:53Z",
+        "version": "1.185.0"
       }
     ],
     "name": "Villain Society",
@@ -49056,6 +49321,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T21:13:27Z",
         "version": "1.4.43"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:26:34Z",
+        "version": "1.4.44"
       }
     ],
     "name": "DailyGift: Earn Rewards",
@@ -55450,6 +55721,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T01:06:28Z",
         "version": "4.96"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:50:50Z",
+        "version": "4.97"
       }
     ],
     "name": "NOAA Aviation PRO Live Weather",
@@ -57862,6 +58139,12 @@
         "mentions_duo": true,
         "released": "2026-11-20T00:20:57Z",
         "version": "1.5.5"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T00:27:01Z",
+        "version": "1.5.6"
       }
     ],
     "name": "Runa: RPG Maker & VN Player",
@@ -57946,9 +58229,15 @@
         "mentions_duo": false,
         "released": "2026-08-27T23:10:40Z",
         "version": "4.0.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T21:23:05Z",
+        "version": "4.1.0"
       }
     ],
-    "name": "ترَبَّع",
+    "name": "تربَّع: لعبة اسئلة جماعية",
     "source": null,
     "status": "unknown",
     "tag": "survey",
@@ -70114,6 +70403,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T17:53:02Z",
         "version": "1.3.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:06:14Z",
+        "version": "1.3.8"
       }
     ],
     "name": "ByBroken Coloring",
@@ -72806,6 +73101,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T07:45:37Z",
         "version": "1.8.65"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:48:03Z",
+        "version": "1.8.66"
       }
     ],
     "name": "Buzzy Party: Chat & Games",
@@ -73389,6 +73690,12 @@
         "mentions_duo": false,
         "released": "2026-11-01T23:31:44Z",
         "version": "1.2.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:30:25Z",
+        "version": "1.2.3"
       }
     ],
     "name": "Filmish",
@@ -73653,6 +73960,12 @@
         "mentions_duo": false,
         "released": "2026-09-20T00:07:06Z",
         "version": "5.1.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:03:08Z",
+        "version": "5.1.4"
       }
     ],
     "name": "Greysheet: Rare Coin Pricing",
@@ -74619,6 +74932,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T15:54:35Z",
         "version": "8.8.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:41:43Z",
+        "version": "8.8.1"
       }
     ],
     "name": "Kifflire:Fantasy Novel Stories",
@@ -75243,6 +75562,12 @@
         "mentions_duo": false,
         "released": "2026-11-03T23:49:57Z",
         "version": "2.2.52"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:46:09Z",
+        "version": "2.2.61"
       }
     ],
     "name": "Idle Obelisk Miner",
@@ -75387,6 +75712,12 @@
         "mentions_duo": false,
         "released": "2026-10-31T20:48:23Z",
         "version": "2.3.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:20:43Z",
+        "version": "2.3.2"
       }
     ],
     "name": "Family Style: Co-op Kitchen",
@@ -82380,6 +82711,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T19:11:43Z",
         "version": "1.8.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:46:05Z",
+        "version": "1.8.5"
       }
     ],
     "name": "EverythingWeather",
@@ -82440,6 +82777,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T08:42:53Z",
         "version": "2.68.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T13:43:01Z",
+        "version": "2.69.0"
       }
     ],
     "name": "Cosmos: Search & Discover",
@@ -82656,6 +82999,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T00:54:27Z",
         "version": "9.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:41:05Z",
+        "version": "9.7.1"
       }
     ],
     "name": "NOAA Weather Radar",
@@ -82686,6 +83035,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T20:05:25Z",
         "version": "16.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:40:49Z",
+        "version": "16.3.1"
       }
     ],
     "name": "NOAA Weather Radio",
@@ -84642,11 +84997,17 @@
         "mentions_duo": false,
         "released": "2026-09-24T16:52:10Z",
         "version": "5.1.3"
+      },
+      {
+        "evidence": "o bring you a better crosswording experience. - Support for iPhone Duo - Hints and reveals now live in the Help menu. Look for the",
+        "mentions_duo": true,
+        "released": "2026-11-28T19:39:43Z",
+        "version": "5.1.4"
       }
     ],
     "name": "Crossword+",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "survey",
     "track_id": 1330947092
   },
@@ -87101,6 +87462,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T15:06:35Z",
         "version": "5.2.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:49:47Z",
+        "version": "5.3"
       }
     ],
     "name": "Shell Drop: AI Agent Terminal",
@@ -93037,6 +93404,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T19:50:29Z",
         "version": "5.2.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:23:54Z",
+        "version": "5.2.2"
       }
     ],
     "name": "GPS Tracks",
@@ -93421,6 +93794,12 @@
         "mentions_duo": false,
         "released": "2026-10-27T19:52:42Z",
         "version": "1.4.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T00:21:12Z",
+        "version": "1.5.0"
       }
     ],
     "name": "OTR 2 - Off The road",
@@ -95533,6 +95912,12 @@
         "mentions_duo": false,
         "released": "2026-11-10T23:39:25Z",
         "version": "3.4.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:24:16Z",
+        "version": "3.5.0"
       }
     ],
     "name": "Final Freeway",
@@ -100176,6 +100561,12 @@
         "mentions_duo": true,
         "released": "2026-11-25T16:52:59Z",
         "version": "5.10.6"
+      },
+      {
+        "evidence": "• Laptop Mode on iPhone Duo now includes built-in Dictation, complementing its custom m",
+        "mentions_duo": true,
+        "released": "2026-11-28T20:06:41Z",
+        "version": "5.10.7"
       }
     ],
     "name": "Screens 5: VNC Remote Desktop",
@@ -100656,6 +101047,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T20:28:48Z",
         "version": "1.0.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:40:03Z",
+        "version": "1.0.7"
       }
     ],
     "name": "World Stock Market Widget",
@@ -103957,6 +104354,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T20:31:56Z",
         "version": "3.397.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T00:07:03Z",
+        "version": "3.398.0"
       }
     ],
     "name": "Trivia Crack Premium Quiz Game",
@@ -104113,6 +104516,12 @@
         "mentions_duo": false,
         "released": "2026-11-19T12:20:46Z",
         "version": "2.2.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T23:44:37Z",
+        "version": "2.3.0"
       }
     ],
     "name": "Artasy - Cozy Coloring Book",
@@ -104893,6 +105302,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T11:25:48Z",
         "version": "3.8.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:47:28Z",
+        "version": "3.9.0"
       }
     ],
     "name": "Luna Teen First Period Tracker",
@@ -105536,6 +105951,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T18:00:28Z",
         "version": "6.5.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:34:03Z",
+        "version": "6.5.7"
       }
     ],
     "name": "Atlas - Rewards Credit Card",
@@ -105740,6 +106161,12 @@
         "mentions_duo": false,
         "released": "2025-01-14T10:03:47Z",
         "version": "1.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:53:11Z",
+        "version": "2.1.1"
       }
     ],
     "name": "EZ Celestial Navigation",
@@ -106209,6 +106636,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T08:00:59Z",
         "version": "18.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:02:28Z",
+        "version": "18.1"
       }
     ],
     "name": "Muse from Meta",
@@ -112117,11 +112550,17 @@
         "mentions_duo": false,
         "released": "2026-11-28T17:06:07Z",
         "version": "2.1.1"
+      },
+      {
+        "evidence": "er 2.2 is here with a new way to browse recipes and cook on iPhone Duo!  • Browse side by side on iPhone Duo. Open your Duo to see",
+        "mentions_duo": true,
+        "released": "2026-11-29T16:49:22Z",
+        "version": "2.2"
       }
     ],
     "name": "Dinner Picker",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "survey",
     "track_id": 1028923252
   },
@@ -112441,6 +112880,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T22:34:55Z",
         "version": "5.8.28"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T21:54:14Z",
+        "version": "5.8.29"
       }
     ],
     "name": "Parrot: Learn Spanish Language",
@@ -113713,9 +114158,15 @@
         "mentions_duo": false,
         "released": "2026-11-20T01:38:01Z",
         "version": "4.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:58:13Z",
+        "version": "4.3"
       }
     ],
-    "name": "NeatEat - Meal Planner",
+    "name": "NeatEat Recipes & Meal Planner",
     "source": null,
     "status": "unknown",
     "tag": "survey",
@@ -114803,6 +115254,12 @@
         "mentions_duo": false,
         "released": "2025-11-14T01:29:11Z",
         "version": "1.1.8"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T03:28:23Z",
+        "version": "1.1.9"
       }
     ],
     "name": "TOP VPN - Easy Fast Secure",
@@ -115883,6 +116340,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T18:11:18Z",
         "version": "1.7.06"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:08:48Z",
+        "version": "1.7.07"
       }
     ],
     "name": "Endless Puncher",
@@ -115991,6 +116454,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T11:43:57Z",
         "version": "5.10.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T11:48:51Z",
+        "version": "5.10.10"
       }
     ],
     "name": "Words of Wonders: Crossword",
@@ -119287,6 +119756,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T15:16:51Z",
         "version": "1000.9.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T11:57:18Z",
+        "version": "1010.0.0"
       }
     ],
     "name": "Merge Bubbles - Word Game",
@@ -123424,6 +123899,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T08:43:19Z",
         "version": "1.0.78"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:20:35Z",
+        "version": "1.0.80"
       }
     ],
     "name": "GiftList – Wishlist & Registry",
@@ -123484,6 +123965,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T23:28:22Z",
         "version": "5.11"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T19:06:21Z",
+        "version": "5.12"
       }
     ],
     "name": "Wheelz - Social Drive Tracker",
@@ -126268,6 +126755,12 @@
         "mentions_duo": false,
         "released": "2026-11-22T12:27:32Z",
         "version": "1.17.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T10:08:24Z",
+        "version": "1.18.0"
       }
     ],
     "name": "HexaDoku",
@@ -126352,6 +126845,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T20:45:47Z",
         "version": "7.1.38"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T17:06:37Z",
+        "version": "7.1.40"
       }
     ],
     "name": "Goodnotes: AI Notes, Docs, PDF",
@@ -128526,6 +129025,12 @@
         "mentions_duo": false,
         "released": "2026-08-18T18:23:53Z",
         "version": "5.9.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:58:38Z",
+        "version": "5.9.2"
       }
     ],
     "name": "iNavX: Marine Navigation",
@@ -128838,6 +129343,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T19:15:18Z",
         "version": "926"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:43:13Z",
+        "version": "955"
       }
     ],
     "name": "Maze Out! - Tap Puzzle",
@@ -128904,6 +129415,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T08:01:35Z",
         "version": "1399"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:12:21Z",
+        "version": "1445"
       }
     ],
     "name": "Block Out! - Color Sort Puzzle",
@@ -131354,6 +131871,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T12:51:13Z",
         "version": "6.12.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:42:31Z",
+        "version": "6.13.3"
       }
     ],
     "name": "Helix Jump",
@@ -134913,6 +135436,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T00:10:13Z",
         "version": "3.2.8"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:51:00Z",
+        "version": "3.3.0"
       }
     ],
     "name": "Hevy - Workout Tracker Gym Log",
@@ -135475,6 +136004,12 @@
         "mentions_duo": false,
         "released": "2026-10-26T16:44:02Z",
         "version": "3.1.8"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:53:07Z",
+        "version": "3.2.0"
       }
     ],
     "name": "Black Color・Coloring Book Noir",
@@ -136597,6 +137132,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T13:41:19Z",
         "version": "12.44.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:40:26Z",
+        "version": "12.45.0"
       }
     ],
     "name": "Hitwicket™ x Sachin Tendulkar",
@@ -139957,6 +140498,12 @@
         "mentions_duo": false,
         "released": "2026-11-22T18:37:45Z",
         "version": "5.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:29:57Z",
+        "version": "5.2"
       }
     ],
     "name": "Ragdoll Mods For Sandbox PG",
@@ -140719,6 +141266,12 @@
         "mentions_duo": false,
         "released": "2026-10-30T23:12:01Z",
         "version": "1.4.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:32:53Z",
+        "version": "1.4.5"
       }
     ],
     "name": "ChronoListen: Audiobook Player",
@@ -143426,6 +143979,12 @@
         "mentions_duo": false,
         "released": "2026-09-21T13:31:57Z",
         "version": "2.26.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:20:47Z",
+        "version": "2.26.3"
       }
     ],
     "name": "Speak News - RSS news reader",
@@ -147307,6 +147866,12 @@
         "mentions_duo": false,
         "released": "2026-11-12T00:56:20Z",
         "version": "1.2.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:15:28Z",
+        "version": "1.2.8"
       }
     ],
     "name": "Mistfall Match: Garden & Story",
@@ -151286,11 +151851,17 @@
         "mentions_duo": false,
         "released": "2026-09-12T16:00:02Z",
         "version": "2.1.4"
+      },
+      {
+        "evidence": "ly ciphertext, and a new device needs no recovery phrase. • iPhone Duo: open it for a two-column Home; close it for the familiar i",
+        "mentions_duo": true,
+        "released": "2026-11-29T19:18:52Z",
+        "version": "3.0.0"
       }
     ],
     "name": "Simply Finance: Budget Tracker",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "survey",
     "track_id": 6757169112
   },
@@ -152738,6 +153309,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T04:19:15Z",
         "version": "2.6.9.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T02:01:01Z",
+        "version": "2.6.9.4"
       }
     ],
     "name": "Cashtra -  Budget Tracker",
@@ -153412,6 +153989,12 @@
         "mentions_duo": false,
         "released": "2026-11-19T06:06:04Z",
         "version": "3.2.5"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T06:55:19Z",
+        "version": "3.2.6"
       }
     ],
     "name": "Simply Sing: My Singing App",
@@ -153976,6 +154559,12 @@
         "mentions_duo": false,
         "released": "2026-11-11T00:55:39Z",
         "version": "26.4.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:21:11Z",
+        "version": "26.4.10"
       }
     ],
     "name": "My Lightning Tracker Pro",
@@ -154054,6 +154643,12 @@
         "mentions_duo": false,
         "released": "2026-11-08T22:45:21Z",
         "version": "26.6.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:21:20Z",
+        "version": "26.6.7"
       }
     ],
     "name": "My Moon Phase Pro - Alerts",
@@ -154090,6 +154685,12 @@
         "mentions_duo": false,
         "released": "2026-11-08T23:12:41Z",
         "version": "26.5.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:22:28Z",
+        "version": "26.5.8"
       }
     ],
     "name": "My Pollen Forecast Pro",
@@ -154120,6 +154721,12 @@
         "mentions_duo": false,
         "released": "2026-11-06T18:07:02Z",
         "version": "26.4.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:21:44Z",
+        "version": "26.4.7"
       }
     ],
     "name": "Flush Toilet Finder Pro",
@@ -154150,6 +154757,12 @@
         "mentions_duo": false,
         "released": "2026-11-06T20:45:49Z",
         "version": "26.6.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:21:00Z",
+        "version": "26.6.5"
       }
     ],
     "name": "My Currency Converter Pro",
@@ -154234,6 +154847,12 @@
         "mentions_duo": false,
         "released": "2026-11-08T23:03:49Z",
         "version": "26.4.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:21:41Z",
+        "version": "26.4.7"
       }
     ],
     "name": "My Tide Times Pro - Tide Chart",
@@ -154972,11 +155591,17 @@
         "mentions_duo": false,
         "released": "2026-10-11T23:40:51Z",
         "version": "2.0.0"
+      },
+      {
+        "evidence": "Watch 2.1.0 refines the map-first experience for iOS 26.6+, iPhone Duo, and iPad:  • Smoother Interactive Drawer: The compact inci",
+        "mentions_duo": true,
+        "released": "2026-11-29T17:17:56Z",
+        "version": "2.1.0"
       }
     ],
     "name": "Bayou City Watch",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "survey",
     "track_id": 6763953630
   },
@@ -155902,6 +156527,12 @@
         "mentions_duo": false,
         "released": "2026-11-19T05:28:05Z",
         "version": "3.2.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:51:24Z",
+        "version": "3.2.1"
       }
     ],
     "name": "SeeSpotBid",
@@ -160518,6 +161149,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T12:37:08Z",
         "version": "7.27.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T12:30:35Z",
+        "version": "7.27.1"
       }
     ],
     "name": "MilGPS",
@@ -162049,6 +162686,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T00:25:20Z",
         "version": "7.8.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:29:47Z",
+        "version": "7.8.1"
       }
     ],
     "name": "Layla",
@@ -164030,6 +164673,12 @@
         "mentions_duo": false,
         "released": "2026-11-16T13:42:29Z",
         "version": "8.5.35"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T11:04:51Z",
+        "version": "8.5.36"
       }
     ],
     "name": "Boutiqaat بوتيكات",
@@ -164234,6 +164883,12 @@
         "mentions_duo": true,
         "released": "2026-11-26T13:35:55Z",
         "version": "27.2.1"
+      },
+      {
+        "evidence": "a stack, a list or a compact list. - Made for iPad, Mac and iPhone Duo: a sidebar with all your passes, an inspector that edits ev",
+        "mentions_duo": true,
+        "released": "2026-11-28T20:50:41Z",
+        "version": "27.2.2"
       }
     ],
     "name": "Walletsmith: Wallet Pass Maker",
@@ -167485,6 +168140,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T17:54:00Z",
         "version": "6.9.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:09:20Z",
+        "version": "6.10.0"
       }
     ],
     "name": "Pilot Logbook - Logger",
@@ -167905,6 +168566,12 @@
         "mentions_duo": false,
         "released": "2026-11-19T19:07:24Z",
         "version": "5.10"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:23:46Z",
+        "version": "5.11"
       }
     ],
     "name": "Upwords - Fun with Words!",
@@ -168583,6 +169250,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T09:10:48Z",
         "version": "8.17.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T23:34:05Z",
+        "version": "8.17.1"
       }
     ],
     "name": "Lovense Remote",
@@ -169441,6 +170114,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T22:56:17Z",
         "version": "2.18.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:03:09Z",
+        "version": "2.18.5"
       }
     ],
     "name": "Luma: Events & Invites",
@@ -170931,6 +171610,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T17:43:40Z",
         "version": "6.0.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T17:12:58Z",
+        "version": "6.1.0"
       }
     ],
     "name": "SketchParty TV",
@@ -171189,6 +171874,12 @@
         "mentions_duo": false,
         "released": "2026-10-31T11:10:25Z",
         "version": "1.5.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T17:44:24Z",
+        "version": "1.7.0"
       }
     ],
     "name": "Glassify: Widgets & Themes",
@@ -172513,6 +173204,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T16:47:20Z",
         "version": "1.8.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:48:55Z",
+        "version": "1.9.0"
       }
     ],
     "name": "DualMac: VNC Remote Desktop",
@@ -174080,6 +174777,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T22:46:56Z",
         "version": "1.0.34"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:47:57Z",
+        "version": "1.0.35"
       }
     ],
     "name": "ROLLIE'S: 35mm Film Camera",
@@ -175413,6 +176116,12 @@
         "mentions_duo": false,
         "released": "2026-11-03T14:49:55Z",
         "version": "9.52.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:38:27Z",
+        "version": "9.53.0"
       }
     ],
     "name": "Medisafe Medication Management",
@@ -175857,6 +176566,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T08:41:21Z",
         "version": "2026.11.20"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:16:32Z",
+        "version": "2026.11.27"
       }
     ],
     "name": "Meetup: Social Events & Groups",
@@ -176932,9 +177647,15 @@
         "mentions_duo": false,
         "released": "2026-11-05T21:42:47Z",
         "version": "4.19.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T08:13:46Z",
+        "version": "4.20.0"
       }
     ],
-    "name": "Revive: AI Face Photo Animator",
+    "name": "Revive: Animate Photo & Face",
     "source": null,
     "status": "unknown",
     "tag": "survey",
@@ -178834,11 +179555,17 @@
         "mentions_duo": false,
         "released": "2024-07-20T08:55:01Z",
         "version": "4.0.3"
+      },
+      {
+        "evidence": "- Support for iPhone Duo. - Support for iOS 26 and 27. - User interface improvements",
+        "mentions_duo": true,
+        "released": "2026-11-28T19:38:07Z",
+        "version": "5.0"
       }
     ],
     "name": "Moonlight Mahjong",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "survey",
     "track_id": 284943962
   },
@@ -179314,6 +180041,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T17:00:42Z",
         "version": "2.5.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:33:56Z",
+        "version": "2.5.1"
       }
     ],
     "name": "Hermes Conduit",
@@ -180664,6 +181397,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T17:11:10Z",
         "version": "5.5.18"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:14:37Z",
+        "version": "5.5.19"
       }
     ],
     "name": "Offtrack: AI DJ Song Mixer",
@@ -181096,6 +181835,12 @@
         "mentions_duo": false,
         "released": "2026-11-14T03:51:30Z",
         "version": "7.9.10"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:40:39Z",
+        "version": "7.9.11"
       }
     ],
     "name": "TREBEL Music - Download Songs",
@@ -183401,6 +184146,12 @@
         "mentions_duo": false,
         "released": "2026-11-22T08:39:51Z",
         "version": "5.81"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T08:06:36Z",
+        "version": "5.82"
       }
     ],
     "name": "monday.com - AI Work Platform",
@@ -184589,6 +185340,12 @@
         "mentions_duo": false,
         "released": "2026-10-20T02:25:27Z",
         "version": "1.4.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T05:03:47Z",
+        "version": "1.5.0"
       }
     ],
     "name": "motonovel",
@@ -184943,6 +185700,12 @@
         "mentions_duo": false,
         "released": "2026-10-23T05:51:53Z",
         "version": "1.0.625"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T11:43:12Z",
+        "version": "1.0.626"
       }
     ],
     "name": "MPL: Bingo & Solitaire Cash",
@@ -185219,6 +185982,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T17:11:18Z",
         "version": "1.30"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:49:33Z",
+        "version": "1.35"
       }
     ],
     "name": "MSK Sono: Ultrasound Guide",
@@ -186551,6 +187320,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T07:11:16Z",
         "version": "3.5.11"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:44:43Z",
+        "version": "3.5.13"
       }
     ],
     "name": "Fax from iPhone: Free of ad",
@@ -186707,6 +187482,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T16:07:46Z",
         "version": "11.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:13:41Z",
+        "version": "11.4"
       }
     ],
     "name": "Real Shuffle Music",
@@ -186851,6 +187632,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T18:48:39Z",
         "version": "1.38"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:52:54Z",
+        "version": "1.39"
       }
     ],
     "name": "Charted – Music Star Life Sim",
@@ -188256,6 +189043,12 @@
         "mentions_duo": false,
         "released": "2026-11-14T23:00:57Z",
         "version": "3.151.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T11:03:09Z",
+        "version": "3.152.0"
       }
     ],
     "name": "mySugr - Diabetes Tracker Log",
@@ -190926,6 +191719,12 @@
         "mentions_duo": true,
         "released": "2026-11-24T15:46:54Z",
         "version": "3.6"
+      },
+      {
+        "evidence": "and hold to magnify. • Show your current book’s cover when iPhone Duo is closed. • Search sales, browse by series, and jump by ti",
+        "mentions_duo": true,
+        "released": "2026-11-28T22:17:45Z",
+        "version": "3.6.1"
       }
     ],
     "name": "Neon Ichiban",
@@ -194532,6 +195331,12 @@
         "mentions_duo": false,
         "released": "2026-11-17T23:23:13Z",
         "version": "6.07"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T23:20:21Z",
+        "version": "6.08"
       }
     ],
     "name": "Baby Tracker - Newborn Log",
@@ -194568,6 +195373,12 @@
         "mentions_duo": false,
         "released": "2026-11-17T23:23:59Z",
         "version": "6.07"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T23:20:48Z",
+        "version": "6.08"
       }
     ],
     "name": "Baby Tracker Pro - Newborn Log",
@@ -195355,11 +196166,17 @@
         "mentions_duo": false,
         "released": "2026-11-19T18:14:17Z",
         "version": "2.4.3"
+      },
+      {
+        "evidence": "CoreCam is now ready for the iPhone Duo!  Enjoy shooting and editing videos on an extra-large displ",
+        "mentions_duo": true,
+        "released": "2026-11-28T18:55:02Z",
+        "version": "2.4.4"
       }
     ],
     "name": "CoreCam",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "survey",
     "track_id": 6739510993
   },
@@ -197967,6 +198784,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T04:14:07Z",
         "version": "1.26.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T04:11:49Z",
+        "version": "1.27.0"
       }
     ],
     "name": "Meowdoku!",
@@ -198915,6 +199738,12 @@
         "mentions_duo": false,
         "released": "2026-10-28T19:52:58Z",
         "version": "3.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:51:41Z",
+        "version": "3.2"
       }
     ],
     "name": "Chatty: One to One",
@@ -199994,6 +200823,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T15:17:33Z",
         "version": "7.0.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:46:45Z",
+        "version": "7.0.7"
       }
     ],
     "name": "Time Master + Billing",
@@ -200060,6 +200895,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T22:00:22Z",
         "version": "1.7.31"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:29:39Z",
+        "version": "1.7.32"
       }
     ],
     "name": "Audiobook Unlimited to eReader",
@@ -200552,6 +201393,12 @@
         "mentions_duo": false,
         "released": "2026-11-14T06:18:16Z",
         "version": "2.0.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:27:26Z",
+        "version": "2.0.7"
       }
     ],
     "name": "STL & STEP File Viewer - Mes3D",
@@ -202760,6 +203607,12 @@
         "mentions_duo": true,
         "released": "2026-11-22T01:16:25Z",
         "version": "2.1.5"
+      },
+      {
+        "evidence": "App start crash fix on iOS 27.2 and improved iPhone Duo support.",
+        "mentions_duo": true,
+        "released": "2026-11-28T22:13:01Z",
+        "version": "2.1.6"
       }
     ],
     "name": "Signal Kiosk",
@@ -204537,6 +205390,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T16:02:29Z",
         "version": "14.6.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T12:17:27Z",
+        "version": "14.7.0"
       }
     ],
     "name": "Bubble Cash",
@@ -205197,6 +206056,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T15:51:02Z",
         "version": "3.11.20"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T02:34:17Z",
+        "version": "3.11.25"
       }
     ],
     "name": "Partiful: Party Invite Maker",
@@ -208554,6 +209419,12 @@
         "mentions_duo": false,
         "released": "2026-11-06T08:38:18Z",
         "version": "35.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T08:40:39Z",
+        "version": "35.8"
       }
     ],
     "name": "Photo Scan App by Photomyne",
@@ -209785,6 +210656,12 @@
         "mentions_duo": false,
         "released": "2026-11-05T18:29:50Z",
         "version": "6.7.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T23:33:40Z",
+        "version": "6.7.3"
       }
     ],
     "name": "Pitch Trainer - Ear Training",
@@ -209893,6 +210770,12 @@
         "mentions_duo": false,
         "released": "2026-11-17T22:23:19Z",
         "version": "0.9.87"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T10:06:18Z",
+        "version": "0.9.88"
       }
     ],
     "name": "APEX Racer",
@@ -210967,6 +211850,12 @@
         "mentions_duo": true,
         "released": "2026-11-19T17:50:15Z",
         "version": "2.5"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T14:39:28Z",
+        "version": "2.6"
       }
     ],
     "name": "Merge Voice Memos",
@@ -211177,6 +212066,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T17:06:21Z",
         "version": "5.1.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:47:50Z",
+        "version": "5.1.1"
       }
     ],
     "name": "iPoe Vol. 1 - Edgar Allan Poe",
@@ -212035,6 +212930,12 @@
         "mentions_duo": false,
         "released": "2026-10-21T17:58:21Z",
         "version": "6.4.10"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:03:12Z",
+        "version": "6.5"
       }
     ],
     "name": "Planet Craft: Mine Block World",
@@ -214826,6 +215727,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T20:24:02Z",
         "version": "2.9.8"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:53:19Z",
+        "version": "2.9.9"
       }
     ],
     "name": "Cosyra: AI Coding Agents",
@@ -216092,6 +216999,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T00:33:17Z",
         "version": "4.53.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:04:34Z",
+        "version": "4.54.0"
       }
     ],
     "name": "Kidney Pal: Renal Diet Tracker",
@@ -217143,6 +218056,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T13:27:24Z",
         "version": "2.10"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:09:47Z",
+        "version": "2.11"
       }
     ],
     "name": "ProphetX Prediction Market",
@@ -217827,6 +218746,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T18:37:32Z",
         "version": "1.9 - The Anniversary Update"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:29:00Z",
+        "version": "1.9 - The Anniversary update (1.9.19)"
       }
     ],
     "name": "Retro Zoo CEO",
@@ -218595,6 +219520,12 @@
         "mentions_duo": false,
         "released": "2026-10-30T03:40:01Z",
         "version": "1.0.98"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T04:23:26Z",
+        "version": "1.0.99"
       }
     ],
     "name": "Traffic Buster: Parking Escape",
@@ -218625,6 +219556,12 @@
         "mentions_duo": false,
         "released": "2026-11-13T04:36:30Z",
         "version": "1.0.97"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T03:20:04Z",
+        "version": "1.0.98"
       }
     ],
     "name": "Traffic Frenzy: Unblock Jams",
@@ -220714,6 +221651,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T22:33:50Z",
         "version": "1.1.58"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:24:15Z",
+        "version": "1.1.60"
       }
     ],
     "name": "rackline.ai - AI Deer Scoring",
@@ -220948,6 +221891,12 @@
         "mentions_duo": false,
         "released": "2026-11-03T01:43:55Z",
         "version": "1.5"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:51:09Z",
+        "version": "1.6"
       }
     ],
     "name": "DashPad - Smart Home Dashboard",
@@ -221716,6 +222665,12 @@
         "mentions_duo": false,
         "released": "2026-11-19T17:42:54Z",
         "version": "6.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:46:58Z",
+        "version": "6.1"
       }
     ],
     "name": "NWS Weather: Deep Weather",
@@ -225046,6 +226001,12 @@
         "mentions_duo": true,
         "released": "2026-11-09T17:17:43Z",
         "version": "5.334"
+      },
+      {
+        "evidence": "- Numerous improvements for iPhone Duo and iPad. - Fixed issues with account sign-in and sign-up.",
+        "mentions_duo": true,
+        "released": "2026-11-28T20:35:04Z",
+        "version": "5.335"
       }
     ],
     "name": "Remote Mouse Pro",
@@ -225520,6 +226481,12 @@
         "mentions_duo": false,
         "released": "2026-11-12T14:58:40Z",
         "version": "2.0.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:32:43Z",
+        "version": "2.0.4"
       }
     ],
     "name": "ResX",
@@ -227832,6 +228799,12 @@
         "mentions_duo": false,
         "released": "2026-11-20T00:30:18Z",
         "version": "4.6.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:30:01Z",
+        "version": "4.6.10"
       }
     ],
     "name": "Prêt à Template",
@@ -232049,6 +233022,12 @@
         "mentions_duo": false,
         "released": "2026-11-05T09:56:46Z",
         "version": "1.27.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T08:38:44Z",
+        "version": "2.0.0"
       }
     ],
     "name": "Train of Hope: Survival Game",
@@ -232739,6 +233718,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T22:09:24Z",
         "version": "1.40.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:21:58Z",
+        "version": "1.41.1"
       }
     ],
     "name": "Knit Out",
@@ -234807,6 +235792,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T02:50:59Z",
         "version": "1.3.62"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T04:59:17Z",
+        "version": "1.3.63"
       }
     ],
     "name": "Loopit - AI Playable Maker",
@@ -238619,6 +239610,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T00:06:38Z",
         "version": "2.2.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:10:04Z",
+        "version": "2.2.2"
       }
     ],
     "name": "Simulon",
@@ -241235,6 +242232,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T17:58:50Z",
         "version": "1.0.37"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:25:25Z",
+        "version": "1.0.38"
       }
     ],
     "name": "Smart Viner",
@@ -243041,6 +244044,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T02:45:38Z",
         "version": "1.1.8"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T14:36:03Z",
+        "version": "1.1.9"
       }
     ],
     "name": "Klondike Solitaire: Brain Game",
@@ -243263,6 +244272,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T15:24:51Z",
         "version": "2.3.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T08:09:10Z",
+        "version": "2.3.1"
       }
     ],
     "name": "Sondo - AI Music Video & AI MV",
@@ -246896,6 +247911,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T23:09:50Z",
         "version": "1.0.5"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:51:08Z",
+        "version": "1.0.6"
       }
     ],
     "name": "Deck-Man: Cassette Player",
@@ -248504,6 +249525,12 @@
         "mentions_duo": false,
         "released": "2026-11-13T20:34:28Z",
         "version": "2026.1.1761"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:24:43Z",
+        "version": "2026.1.2487"
       }
     ],
     "name": "Stick War: Legacy",
@@ -249609,11 +250636,17 @@
         "mentions_duo": false,
         "released": "2026-11-19T05:19:17Z",
         "version": "11.6.0"
+      },
+      {
+        "evidence": "* Fixed: Issue where taps may not respond on iPad or open iPhone Duo * Various other fixes and refinements  STREAKS 11.6:  * New",
+        "mentions_duo": true,
+        "released": "2026-11-28T22:07:20Z",
+        "version": "11.6.1"
       }
     ],
     "name": "Streaks",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "mine",
     "track_id": 963034692
   },
@@ -251706,6 +252739,12 @@
         "mentions_duo": false,
         "released": "2026-11-15T11:44:08Z",
         "version": "1.64.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T11:55:36Z",
+        "version": "1.65.1"
       }
     ],
     "name": "Domino Dreams™",
@@ -255578,6 +256617,12 @@
         "mentions_duo": false,
         "released": "2026-11-11T16:17:58Z",
         "version": "1.1.34"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:51:00Z",
+        "version": "1.1.36"
       }
     ],
     "name": "Amelia: Get Paid to Do Chores",
@@ -256718,6 +257763,12 @@
         "mentions_duo": false,
         "released": "2026-09-26T15:04:42Z",
         "version": "1.0.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T02:54:31Z",
+        "version": "1.1.0"
       }
     ],
     "name": "Just Radar: NOAA Weather Radar",
@@ -258765,6 +259816,12 @@
         "mentions_duo": false,
         "released": "2026-08-06T16:13:07Z",
         "version": "2.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T08:04:58Z",
+        "version": "2.1"
       }
     ],
     "name": "The Fly: Market Moving News",
@@ -261909,6 +262966,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T06:56:05Z",
         "version": "2.5.8"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:42:23Z",
+        "version": "2.5.9"
       }
     ],
     "name": "TimeWarp – Time Warp Scan",
@@ -263908,6 +264971,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T07:46:13Z",
         "version": "1.0.377"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:29:16Z",
+        "version": "1.0.378"
       }
     ],
     "name": "Weathergraph weather widget",
@@ -265409,6 +266478,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T20:25:24Z",
         "version": "1.5.11"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:50:32Z",
+        "version": "1.5.12"
       }
     ],
     "name": "Claude Code Notifier Companion",
@@ -265595,6 +266670,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T17:01:19Z",
         "version": "1.5.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T17:09:39Z",
+        "version": "1.6"
       }
     ],
     "name": "JetRemote",
@@ -265985,6 +267066,12 @@
         "mentions_duo": false,
         "released": "2026-11-22T05:04:35Z",
         "version": "1.1.15"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T05:35:57Z",
+        "version": "1.1.16"
       }
     ],
     "name": "Artmate: Drawing Together",
@@ -266921,6 +268008,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T12:29:15Z",
         "version": "5.205.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T14:12:33Z",
+        "version": "5.206.0"
       }
     ],
     "name": "Moovit: Bus & Transit Tracker",
@@ -270449,6 +271542,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T08:45:12Z",
         "version": "2.9859"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:33:35Z",
+        "version": "2.9861"
       }
     ],
     "name": "Tuning Club Online: Car Racing",
@@ -272299,6 +273398,12 @@
         "mentions_duo": false,
         "released": "2026-11-13T20:30:13Z",
         "version": "2026-11-13"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:12:57Z",
+        "version": "2026-11-27"
       }
     ],
     "name": "WigglyPaint's Fork:JigglyPaint",
@@ -273235,6 +274340,12 @@
         "mentions_duo": true,
         "released": "2026-11-27T17:05:18Z",
         "version": "12.2.4"
+      },
+      {
+        "evidence": "fixes  New in version 12: ============= - Added support for iPhone Duo: the app now adapts to its wide, foldable screen as well as",
+        "mentions_duo": true,
+        "released": "2026-11-28T22:44:54Z",
+        "version": "12.2.5"
       }
     ],
     "name": "iTablaPro",
@@ -274233,6 +275344,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T17:34:22Z",
         "version": "7.5.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:30:23Z",
+        "version": "8.0.0"
       }
     ],
     "name": "Countdown",
@@ -275343,6 +276460,12 @@
         "mentions_duo": false,
         "released": "2026-11-12T04:59:39Z",
         "version": "2.0.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:27:45Z",
+        "version": "2.0.7"
       }
     ],
     "name": "Blossom Word Search",
@@ -275925,6 +277048,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T00:06:55Z",
         "version": "9.0.191"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:08:54Z",
+        "version": "9.0.196"
       }
     ],
     "name": "Shot Tracer",
@@ -280486,6 +281615,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T03:52:58Z",
         "version": "2.1.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:35:16Z",
+        "version": "2.1.10"
       }
     ],
     "name": "Country Days Tracker: Bounded",
@@ -280648,6 +281783,12 @@
         "mentions_duo": false,
         "released": "2026-11-13T23:58:21Z",
         "version": "4.24.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:40:02Z",
+        "version": "4.25.0"
       }
     ],
     "name": "Wave: Small Business Software",
@@ -282784,11 +283925,17 @@
         "mentions_duo": false,
         "released": "2026-11-17T22:16:17Z",
         "version": "1.5"
+      },
+      {
+        "evidence": "Bug Fixes iPhone Duo Optimizations",
+        "mentions_duo": true,
+        "released": "2026-11-29T16:49:12Z",
+        "version": "1.5.5"
       }
     ],
     "name": "Summit - Health Tracking",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "survey",
     "track_id": 6791787687
   },
@@ -284657,6 +285804,12 @@
         "mentions_duo": false,
         "released": "2026-11-16T19:05:56Z",
         "version": "3.16.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T17:38:33Z",
+        "version": "3.16.2"
       }
     ],
     "name": "Private VPN Proxy – Windscribe",
@@ -285719,6 +286872,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T03:57:29Z",
         "version": "15.7.85"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T06:34:25Z",
+        "version": "15.7.86"
       }
     ],
     "name": "Filmora: AI Video Editor&Maker",
@@ -287201,6 +288360,12 @@
         "mentions_duo": false,
         "released": "2026-10-19T10:43:49Z",
         "version": "1.25.25"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:22:06Z",
+        "version": "1.25.28"
       }
     ],
     "name": "Business Empire: RichMan",
@@ -288683,6 +289848,12 @@
         "mentions_duo": false,
         "released": "2026-11-28T17:36:08Z",
         "version": "2.0.19"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:28:29Z",
+        "version": "2.0.21"
       }
     ],
     "name": "Rain Maps",
@@ -291071,6 +292242,12 @@
         "mentions_duo": false,
         "released": "2026-09-08T21:57:51Z",
         "version": "3.3.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:46:46Z",
+        "version": "3.4.0"
       }
     ],
     "name": "Phomo — Film Photo Lab",
@@ -294030,6 +295207,12 @@
         "mentions_duo": false,
         "released": "2026-11-11T21:42:16Z",
         "version": "1.2.30"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:39:00Z",
+        "version": "1.2.31"
       }
     ],
     "name": "Corly: Color Picker Relax",
@@ -296051,6 +297234,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T10:51:14Z",
         "version": "2026.48.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:15:34Z",
+        "version": "2026.48.5"
       }
     ],
     "name": "komoot - hike, bike & run",
@@ -296873,6 +298062,12 @@
         "mentions_duo": false,
         "released": "2026-11-14T15:32:51Z",
         "version": "1.0.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:07:04Z",
+        "version": "1.0.1"
       }
     ],
     "name": "Expose HTTP Server",
@@ -297395,6 +298590,12 @@
         "mentions_duo": true,
         "released": "2026-11-24T09:55:21Z",
         "version": "3.0.0"
+      },
+      {
+        "evidence": "wnloaded to make sure they’re available when you need it. * iPhone Duo optimization. * Significant under the hood changes and impr",
+        "mentions_duo": true,
+        "released": "2026-11-29T12:50:08Z",
+        "version": "3.0.1"
       }
     ],
     "name": "Smart Comic Reader",
@@ -298037,6 +299238,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T19:10:01Z",
         "version": "1.8.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T23:45:12Z",
+        "version": "1.8.5"
       }
     ],
     "name": "Scriptable",
@@ -298379,6 +299586,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T06:00:18Z",
         "version": "8.46.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T23:19:32Z",
+        "version": "8.47.0"
       }
     ],
     "name": "DoorDash: Food, Grocery, More",
@@ -300359,6 +301572,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T15:38:49Z",
         "version": "1.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:02:41Z",
+        "version": "1.10"
       }
     ],
     "name": "HomePad: Elegant Home Control",
@@ -300695,6 +301914,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T08:28:11Z",
         "version": "8.4.56"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T13:41:28Z",
+        "version": "8.4.57"
       }
     ],
     "name": "Fonts - AI Stickers",
@@ -301326,6 +302551,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T19:26:40Z",
         "version": "1.50.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T05:06:13Z",
+        "version": "1.50.7"
       }
     ],
     "name": "All Out: Play with Friends",
@@ -306110,6 +307341,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T10:16:11Z",
         "version": "2026.111.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T10:33:32Z",
+        "version": "2026.112.1"
       }
     ],
     "name": "Guardio: Mobile Phone Security",
@@ -307298,6 +308535,12 @@
         "mentions_duo": false,
         "released": "2026-11-16T17:48:33Z",
         "version": "3.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:49:40Z",
+        "version": "6.1"
       }
     ],
     "name": "Readwise Books",
@@ -307514,6 +308757,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T14:56:42Z",
         "version": "4.6.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:13:15Z",
+        "version": "4.6.4"
       }
     ],
     "name": "Settlemate: Claim Savings",
@@ -308648,6 +309897,12 @@
         "mentions_duo": false,
         "released": "2026-10-20T06:54:38Z",
         "version": "4.9.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T07:39:25Z",
+        "version": "4.10.0"
       }
     ],
     "name": "Baly حجز تكسي،توصيل طعام | بلي",
@@ -312092,6 +313347,12 @@
         "mentions_duo": true,
         "released": "2026-11-11T16:30:41Z",
         "version": "2.1.0"
+      },
+      {
+        "evidence": "rings two new 3D animations, 4K video and six poses for the iPhone Duo.  UNVEIL AND HERO Two new 3D animations, each with its own",
+        "mentions_duo": true,
+        "released": "2026-11-29T18:22:25Z",
+        "version": "2.1.1"
       }
     ],
     "name": "Mockup & Demo Maker: Screeny",
@@ -312182,6 +313443,12 @@
         "mentions_duo": false,
         "released": "2026-11-23T06:50:49Z",
         "version": "1.1.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T06:57:17Z",
+        "version": "1.1.7"
       }
     ],
     "name": "Age of Spirits",
@@ -313641,6 +314908,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T17:03:06Z",
         "version": "6.12.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:56:42Z",
+        "version": "6.13.0"
       }
     ],
     "name": "Weather + Radar & Rain Alerts",
@@ -314359,6 +315632,12 @@
         "mentions_duo": true,
         "released": "2026-10-21T02:18:35Z",
         "version": "4.1.0"
+      },
+      {
+        "evidence": "nguage. • Clearer time zones under every station's times. • iPhone Duo: station tabs sit in the side column when it's closed. • Fi",
+        "mentions_duo": true,
+        "released": "2026-11-29T16:49:01Z",
+        "version": "4.2.0"
       }
     ],
     "name": "Tides Near Me",
@@ -314593,6 +315872,12 @@
         "mentions_duo": false,
         "released": "2026-11-17T22:32:17Z",
         "version": "18.16.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:48:44Z",
+        "version": "18.16.2"
       }
     ],
     "name": "MEGA: Encrypted Cloud Storage",
@@ -315697,6 +316982,12 @@
         "mentions_duo": false,
         "released": "2017-11-11T15:47:14Z",
         "version": "3.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:06:15Z",
+        "version": "4.0"
       }
     ],
     "name": "Words Alone",
@@ -318509,6 +319800,12 @@
         "mentions_duo": true,
         "released": "2026-11-13T22:33:03Z",
         "version": "7.5.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:25:30Z",
+        "version": "7.6.0"
       }
     ],
     "name": "OBD Fusion",
@@ -319175,6 +320472,12 @@
         "mentions_duo": false,
         "released": "2026-11-25T07:10:38Z",
         "version": "2026.1124.1811"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:37:25Z",
+        "version": "2026.1127.1828"
       }
     ],
     "name": "uBlock Origin Lite",
@@ -320291,6 +321594,12 @@
         "mentions_duo": false,
         "released": "2026-11-22T19:04:01Z",
         "version": "4.36"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T17:16:56Z",
+        "version": "4.37"
       }
     ],
     "name": "MapTap.gg",
@@ -320477,6 +321786,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T00:05:23Z",
         "version": "7.2.5"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T18:24:34Z",
+        "version": "7.2.6"
       }
     ],
     "name": "Disk Decipher",
@@ -321269,6 +322584,12 @@
         "mentions_duo": true,
         "released": "2026-11-23T18:53:39Z",
         "version": "1.55"
+      },
+      {
+        "evidence": "ackpad, or a Magic Mouse - Expanded glyph selection and new iPhone Duo glyphs for your Smart Feeds and folders - Improvements to t",
+        "mentions_duo": true,
+        "released": "2026-11-28T19:41:15Z",
+        "version": "1.57"
       }
     ],
     "name": "Reader Ultra",
@@ -322817,6 +324138,12 @@
         "mentions_duo": false,
         "released": "2026-07-23T00:57:53Z",
         "version": "2.8.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:37:38Z",
+        "version": "2.9.0"
       }
     ],
     "name": "HamStudy.org",
@@ -324151,6 +325478,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T06:24:09Z",
         "version": "1.23.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:20:21Z",
+        "version": "1.24.0"
       }
     ],
     "name": "Math Solitaire: Brain Puzzle",
@@ -324453,6 +325786,12 @@
         "mentions_duo": false,
         "released": "2026-09-26T00:31:19Z",
         "version": "1.49"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:36:19Z",
+        "version": "1.50"
       }
     ],
     "name": "Weather ..",
@@ -326026,6 +327365,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T01:42:56Z",
         "version": "14.5"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T01:04:29Z",
+        "version": "14.6"
       }
     ],
     "name": "Yarn Fever! Unravel Puzzle",
@@ -326578,6 +327923,12 @@
         "mentions_duo": true,
         "released": "2026-10-24T16:08:06Z",
         "version": "1.5.4"
+      },
+      {
+        "evidence": "le app icon badges for the unwatched episodes - Support for iPhone Duo - Bug fixes and improvements",
+        "mentions_duo": true,
+        "released": "2026-11-28T20:14:37Z",
+        "version": "1.5.5"
       }
     ],
     "name": "TV Show Tracker - TV Club",
@@ -326650,6 +328001,12 @@
         "mentions_duo": true,
         "released": "2026-10-23T20:32:07Z",
         "version": "3.0.3"
+      },
+      {
+        "evidence": "- Support for iPhone Duo - Bug fixes and improvements",
+        "mentions_duo": true,
+        "released": "2026-11-28T20:15:33Z",
+        "version": "3.0.4"
       }
     ],
     "name": "PasteMe - Pastebin Client",
@@ -326770,6 +328127,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T00:51:46Z",
         "version": "3.4.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T20:15:24Z",
+        "version": "3.4.2"
       }
     ],
     "name": "Полный Грамотей!",
@@ -326860,6 +328223,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T17:18:25Z",
         "version": "1.0.9"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T19:35:46Z",
+        "version": "1.0.10"
       }
     ],
     "name": "Карта БПЛА — радар онлайн",
@@ -328403,6 +329772,12 @@
         "mentions_duo": false,
         "released": "2026-11-10T09:56:37Z",
         "version": "1.72.02"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T00:23:20Z",
+        "version": "1.73.02"
       }
     ],
     "name": "QuizDuel! Trivia & Quiz game",
@@ -328685,6 +330060,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T06:52:48Z",
         "version": "4.2.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:06:39Z",
+        "version": "4.2.4"
       }
     ],
     "name": "Stark Bodyweight",
@@ -328709,6 +330090,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T07:57:05Z",
         "version": "4.2.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:06:54Z",
+        "version": "4.2.4"
       }
     ],
     "name": "Stark Dumbbell",
@@ -328739,6 +330126,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T07:53:16Z",
         "version": "4.2.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:07:08Z",
+        "version": "4.2.4"
       }
     ],
     "name": "Stark Resistance Band",
@@ -328769,6 +330162,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T06:52:17Z",
         "version": "4.2.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:07:03Z",
+        "version": "4.2.4"
       }
     ],
     "name": "Stark Kettlebell",
@@ -328799,6 +330198,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T07:56:38Z",
         "version": "4.2.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:07:18Z",
+        "version": "4.2.4"
       }
     ],
     "name": "Stark Stretch",
@@ -328829,6 +330234,12 @@
         "mentions_duo": false,
         "released": "2026-11-18T06:51:32Z",
         "version": "4.2.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T09:07:22Z",
+        "version": "4.2.4"
       }
     ],
     "name": "Stark Suspension",
@@ -330239,6 +331650,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T10:15:03Z",
         "version": "2.5.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T06:39:53Z",
+        "version": "2.5.7"
       }
     ],
     "name": "That Girl: Become a Clean Girl",
@@ -330305,6 +331722,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T17:19:39Z",
         "version": "1.5.61"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:07:39Z",
+        "version": "1.5.62"
       }
     ],
     "name": "Thrifty Joe",
@@ -330623,6 +332046,12 @@
         "mentions_duo": false,
         "released": "2026-11-21T00:03:57Z",
         "version": "3.1.8"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-28T22:12:28Z",
+        "version": "3.1.9"
       }
     ],
     "name": "Koupon: Promo Codes & Deals",
@@ -332028,6 +333457,12 @@
         "mentions_duo": false,
         "released": "2026-11-24T20:57:33Z",
         "version": "2.0.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:49:05Z",
+        "version": "2.0.14"
       }
     ],
     "name": "MEBİ",
@@ -332082,6 +333517,12 @@
         "mentions_duo": false,
         "released": "2026-11-26T04:30:39Z",
         "version": "year 2.0.25 ʕ-.-ʔ"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T02:01:38Z",
+        "version": "year 2.0.26 ʕ-.-ʔ"
       }
     ],
     "name": "Mio Travel",
@@ -335835,6 +337276,7 @@
         "version": "2.0.0"
       }
     ],
+    "missing": true,
     "name": "TVfit",
     "source": null,
     "status": "unknown",
@@ -336296,6 +337738,12 @@
         "mentions_duo": true,
         "released": "2026-11-19T19:18:51Z",
         "version": "10.2.9"
+      },
+      {
+        "evidence": "esigns by name, and share photos to a Space from any app. • iPhone Duo support, keyboard shortcuts and Help in 14 languages.  Ques",
+        "mentions_duo": true,
+        "released": "2026-11-29T01:03:41Z",
+        "version": "10.3.0"
       }
     ],
     "name": "uMake: AI 3D Modeling & CAD",
@@ -336512,6 +337960,12 @@
         "mentions_duo": false,
         "released": "2026-11-27T21:13:30Z",
         "version": "7.0.800"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-11-29T16:51:33Z",
+        "version": "7.0.830"
       }
     ],
     "name": "Sticker GO!",
