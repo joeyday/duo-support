@@ -4785,6 +4785,12 @@
         "mentions_duo": false,
         "released": "2026-12-27T01:11:24Z",
         "version": "15.19.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T05:01:16Z",
+        "version": "15.19.2"
       }
     ],
     "name": "Coverstar - Positive Social",
@@ -5031,6 +5037,12 @@
         "mentions_duo": false,
         "released": "2026-11-17T22:24:59Z",
         "version": "2.8.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T05:34:41Z",
+        "version": "2.8.7"
       }
     ],
     "name": "Corvus RSS Reader for Safari",
@@ -5181,6 +5193,12 @@
         "mentions_duo": false,
         "released": "2026-12-13T09:18:38Z",
         "version": "4.26.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T12:22:09Z",
+        "version": "4.27.0"
       }
     ],
     "name": "Riverside: Record, Edit, Share",
@@ -54806,6 +54824,12 @@
         "mentions_duo": false,
         "released": "2026-12-16T05:38:16Z",
         "version": "17.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T09:44:01Z",
+        "version": "17.1"
       }
     ],
     "name": "AllStays Camp & RV: Camping",
@@ -55178,6 +55202,12 @@
         "mentions_duo": false,
         "released": "2026-12-22T23:29:39Z",
         "version": "1.0.70"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T18:41:40Z",
+        "version": "1.0.71"
       }
     ],
     "name": "Flashback Trivia",
@@ -55262,6 +55292,12 @@
         "mentions_duo": false,
         "released": "2026-12-22T18:02:24Z",
         "version": "1.0.26"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T18:17:15Z",
+        "version": "1.0.27"
       }
     ],
     "name": "TriviaPeak: Trivia Quiz Games",
@@ -57430,6 +57466,12 @@
         "mentions_duo": false,
         "released": "2026-12-20T21:16:50Z",
         "version": "2.2.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T05:02:11Z",
+        "version": "2.2.3"
       }
     ],
     "name": "LowPoly 3D Modeling",
@@ -85634,11 +85676,17 @@
         "mentions_duo": false,
         "released": "2026-09-16T21:34:09Z",
         "version": "0.11"
+      },
+      {
+        "evidence": "anels, right-click menus, and keyboard shortcuts • Adaptive iPhone Duo support • Refreshed Brick of the Day widgets for iPhone & i",
+        "mentions_duo": true,
+        "released": "2026-12-28T23:42:14Z",
+        "version": "0.12"
       }
     ],
     "name": "BrickGL",
-    "source": null,
-    "status": "unknown",
+    "source": "release_notes",
+    "status": "supported",
     "tag": "survey",
     "track_id": 6760107754
   },
@@ -85742,6 +85790,12 @@
         "mentions_duo": false,
         "released": "2026-12-22T14:22:33Z",
         "version": "2026.1220.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T05:24:31Z",
+        "version": "2026.1222.0"
       }
     ],
     "name": "Brick - Ditch Distractions",
@@ -106095,6 +106149,12 @@
         "mentions_duo": false,
         "released": "2026-12-22T12:14:54Z",
         "version": "1.4.28"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T10:40:37Z",
+        "version": "1.4.30"
       }
     ],
     "name": "Credit Booster AI: Fix & Build",
@@ -106269,6 +106329,12 @@
         "mentions_duo": false,
         "released": "2026-12-08T20:53:18Z",
         "version": "7.35.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T17:13:31Z",
+        "version": "7.35.2"
       }
     ],
     "name": "Credit Sesame: Grow Your Score",
@@ -106341,6 +106407,12 @@
         "mentions_duo": false,
         "released": "2026-12-15T12:48:28Z",
         "version": "2.0.25"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T11:19:02Z",
+        "version": "2.0.26"
       }
     ],
     "name": "CCN: TCG & Collectible Alerts",
@@ -106851,6 +106923,12 @@
         "mentions_duo": false,
         "released": "2026-11-19T10:01:05Z",
         "version": "2.0.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T08:20:34Z",
+        "version": "2.0.2"
       }
     ],
     "name": "Check the Weather",
@@ -107607,6 +107685,12 @@
         "mentions_duo": false,
         "released": "2026-12-24T13:47:54Z",
         "version": "1.7.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T07:45:50Z",
+        "version": "1.7.5"
       }
     ],
     "name": "2 3 4 Player Games Pro",
@@ -108446,6 +108530,12 @@
         "mentions_duo": false,
         "released": "2026-11-11T11:30:02Z",
         "version": "2.3.16"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T11:41:38Z",
+        "version": "2.3.17"
       }
     ],
     "name": "TCM Clinic Aid",
@@ -108470,6 +108560,12 @@
         "mentions_duo": false,
         "released": "2026-11-11T11:30:20Z",
         "version": "2.2.31"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T11:40:24Z",
+        "version": "2.2.32"
       }
     ],
     "name": "TCM Clinic AidHD",
@@ -110319,6 +110415,12 @@
         "mentions_duo": false,
         "released": "2026-12-22T11:52:47Z",
         "version": "1.6.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T17:59:23Z",
+        "version": "1.6.7"
       }
     ],
     "name": "Reference Board: Mood Board",
@@ -111489,6 +111591,12 @@
         "mentions_duo": false,
         "released": "2026-12-02T12:30:18Z",
         "version": "3.1.12"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T18:14:49Z",
+        "version": "3.1.13"
       }
     ],
     "name": "SwingDraw: Golf Swing Analyzer",
@@ -111831,6 +111939,12 @@
         "mentions_duo": false,
         "released": "2026-12-14T15:30:44Z",
         "version": "2.2.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T10:34:09Z",
+        "version": "2.2.5"
       }
     ],
     "name": "DayDare",
@@ -138933,6 +139047,12 @@
         "mentions_duo": false,
         "released": "2026-12-24T06:24:59Z",
         "version": "1.117.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T08:01:26Z",
+        "version": "1.118.0"
       }
     ],
     "name": "frenzy - friends only",
@@ -140049,6 +140169,12 @@
         "mentions_duo": false,
         "released": "2026-12-24T11:25:37Z",
         "version": "3.1.5"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T18:13:50Z",
+        "version": "3.1.6"
       }
     ],
     "name": "JustFit: Lazy Workout & Fit",
@@ -142095,6 +142221,12 @@
         "mentions_duo": true,
         "released": "2026-11-22T01:15:01Z",
         "version": "9.0.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-28T23:20:05Z",
+        "version": "9.1.0"
       }
     ],
     "name": "Ultra Fast EV Charging Station",
@@ -142725,6 +142857,12 @@
         "mentions_duo": false,
         "released": "2026-12-11T17:39:44Z",
         "version": "2.610.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T14:27:17Z",
+        "version": "2.626.4"
       }
     ],
     "name": "Breeze Airways",
@@ -142977,6 +143115,12 @@
         "mentions_duo": false,
         "released": "2026-12-14T14:13:49Z",
         "version": "3.64.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T13:13:34Z",
+        "version": "3.65.4"
       }
     ],
     "name": "FlyMeOut",
@@ -152451,6 +152595,12 @@
         "mentions_duo": false,
         "released": "2026-12-03T07:09:57Z",
         "version": "19.1.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T07:02:49Z",
+        "version": "19.1.3"
       }
     ],
     "name": "Gap: Apparel, denim and more",
@@ -152487,6 +152637,12 @@
         "mentions_duo": false,
         "released": "2026-12-03T07:10:21Z",
         "version": "19.1.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T07:03:36Z",
+        "version": "19.1.3"
       }
     ],
     "name": "Old Navy: Shop for New Clothes",
@@ -153519,6 +153675,12 @@
         "mentions_duo": false,
         "released": "2026-12-25T15:09:15Z",
         "version": "1.2.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T18:02:08Z",
+        "version": "1.2.4"
       }
     ],
     "name": "Origami AR: Step by Step Fold",
@@ -253430,6 +253592,12 @@
         "mentions_duo": false,
         "released": "2026-11-30T00:12:59Z",
         "version": "4.0.3"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T17:43:01Z",
+        "version": "4.0.4"
       }
     ],
     "name": "Offline Music Player",
@@ -253772,6 +253940,12 @@
         "mentions_duo": false,
         "released": "2026-12-20T21:17:46Z",
         "version": "2.5.4"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T14:28:13Z",
+        "version": "2.5.6"
       }
     ],
     "name": "Speed Alert LA: Speed Cameras",
@@ -254198,6 +254372,12 @@
         "mentions_duo": false,
         "released": "2026-12-02T18:02:43Z",
         "version": "3.3.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T05:25:35Z",
+        "version": "3.3.2"
       }
     ],
     "name": "Patterning 3 : Drum Machine",
@@ -255960,6 +256140,12 @@
         "mentions_duo": false,
         "released": "2026-12-22T16:15:22Z",
         "version": "2.9.41"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T01:53:03Z",
+        "version": "3.0.0"
       }
     ],
     "name": "OpenEvidence",
@@ -256002,6 +256188,12 @@
         "mentions_duo": false,
         "released": "2026-12-21T23:34:04Z",
         "version": "1.74.7"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-28T23:48:12Z",
+        "version": "1.75.20"
       }
     ],
     "name": "Fillwords: Word Search Puzzles",
@@ -265823,6 +266015,12 @@
         "mentions_duo": false,
         "released": "2026-12-02T21:19:03Z",
         "version": "1.8.2"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-28T23:26:55Z",
+        "version": "1.9.0"
       }
     ],
     "name": "Jigsaw Block Sort",
@@ -266135,6 +266333,12 @@
         "mentions_duo": false,
         "released": "2026-12-18T02:17:36Z",
         "version": "0.0.9417"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T03:45:32Z",
+        "version": "0.0.9421"
       }
     ],
     "name": "Pikkit: Sports Betting Tracker",
@@ -268350,6 +268554,12 @@
         "mentions_duo": false,
         "released": "2026-12-25T15:08:52Z",
         "version": "2.090"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T18:30:47Z",
+        "version": "2.091"
       }
     ],
     "name": "Word Collect: Word Search Game",
@@ -273979,6 +274189,12 @@
         "mentions_duo": false,
         "released": "2026-12-24T20:21:19Z",
         "version": "2.163.1"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T17:19:19Z",
+        "version": "2.163.2"
       }
     ],
     "name": "Pray.com: Bible & Daily Prayer",
@@ -274939,6 +275155,12 @@
         "mentions_duo": false,
         "released": "2026-12-28T20:02:32Z",
         "version": "1.0.228"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T09:17:11Z",
+        "version": "1.0.229"
       }
     ],
     "name": "HotStock - in-stock alerts",
@@ -287295,6 +287517,12 @@
         "mentions_duo": false,
         "released": "2026-11-13T10:58:56Z",
         "version": "5.6"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T09:03:45Z",
+        "version": "5.7"
       }
     ],
     "name": "Reverse Audio: Sing Challenge",
@@ -288306,6 +288534,12 @@
         "mentions_duo": false,
         "released": "2026-12-03T03:58:01Z",
         "version": "11.5"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T10:48:59Z",
+        "version": "11.6"
       }
     ],
     "name": "Fonts & Emoji Keyboard.",
@@ -306043,6 +306277,12 @@
         "mentions_duo": false,
         "released": "2026-12-24T12:56:24Z",
         "version": "14.4.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-28T23:31:49Z",
+        "version": "14.4.1"
       }
     ],
     "name": "Mico - Widget & Live Wallpaper",
@@ -306529,6 +306769,12 @@
         "mentions_duo": false,
         "released": "2026-12-22T21:35:40Z",
         "version": "1.18"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T17:59:50Z",
+        "version": "2.0"
       }
     ],
     "name": "Smart Printer for HP*",
@@ -379517,6 +379763,12 @@
         "mentions_duo": false,
         "released": "2026-12-25T01:12:25Z",
         "version": "1.87"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T00:12:08Z",
+        "version": "1.88"
       }
     ],
     "name": "Jewel Color Sort:Diamond Games",
@@ -380622,6 +380874,12 @@
         "mentions_duo": false,
         "released": "2026-12-17T08:48:57Z",
         "version": "2.0.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T14:59:44Z",
+        "version": "2.0.1"
       }
     ],
     "name": "Dress up Game for Little Girls",
@@ -412496,6 +412754,12 @@
         "mentions_duo": false,
         "released": "2026-12-28T02:04:53Z",
         "version": "7.12.0"
+      },
+      {
+        "evidence": null,
+        "mentions_duo": false,
+        "released": "2026-12-29T05:17:42Z",
+        "version": "7.12.1"
       }
     ],
     "name": "NPR: National & Local News",
